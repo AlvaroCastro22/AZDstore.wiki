@@ -4,14 +4,14 @@ Esta sera una pagina de joyeria y artilugios de lujo para hombres.
 
 Objetivos:
 
-* Ser una pagina que brinde una experiencia de usuario facil y entendible
+* Ser una pagina con diseño UX facil y entendible, llamativa a la vista, que muestre elegancia y status
 * Pagina responsiva, que se adapte a cualquier dispositivo
-* Brindar informacion precisa de los productos al cliente 
-* Pagina llamativa a la vista, que muestre elegancia y status
 * Optimizar rendimiento en celulares
-* Permitir llenar un formulario para que el administrador se comunique con las personas
+* Realizar buenas practicas en el codigo
+* Implementar funcionalidades como: Permitir llenar un formulario para que el administrador se comunique con las personas
+* Publicarlo en produccion al terminar
 
-Objetivos Avanzados:
+Funcionalidades Avanzadas:
 * Que permita al administrador editar los productos, precios e imagenes a su gusto
 * Permitir crear un mensaje especificado de wsp con los productos que el cliente selecciono
 * Autenticacion de clientes, para guardar sus preferencias e informacion
