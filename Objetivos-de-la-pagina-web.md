@@ -11,8 +11,3 @@ Objetivos:
 * Implementar funcionalidades como: Permitir llenar un formulario para que el administrador se comunique con las personas
 * Publicarlo en produccion al terminar
 
-Funcionalidades Avanzadas:
-* Que permita al administrador editar los productos, precios e imagenes a su gusto
-* Permitir crear un mensaje especificado de wsp con los productos que el cliente selecciono
-* Autenticacion de clientes, para guardar sus preferencias e informacion
-* Permitir tener un carrito de compra
