@@ -1,6 +1,6 @@
 # **Bienvenido al repositorio de AZDStore!!**
 
-Esta sera una pagina de joyeria y artilugios de lujo para hombres.
+Esta sera una pagina de perfumes y fragancias para hombres.
 
 Objetivos:
 
