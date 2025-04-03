@@ -65,3 +65,11 @@ Comportamientos: Usa mucho el celular, agil con la navegacion por internet tanto
    * Jhon
        * Escenario 1: Tiene una fiesta planeada para fin de mes y quiere mejorar su estilo comprando un perfume, algo bueno pero barato que pueda comprar con sus ahorros
        * Escenario 2: Jhon se distrae con facilidad, por lo que ve un anuncio de una pagina web de perfumes, cuya interactividad y simpleza lo ayuda a buscar el perfume ideal.
+
+4.  Historias de usuario
+
+Tener una pagina de confianza que enseña con guias y preguntas frecuentes y tambien de buenas ofertas
+Comprar facil desde el celular
+Mantenga los perfumes ya comprados
+Una interactividad y dinamica facil de entender
+Productos con diferentes tipos de segmentacion: calidos/frios, oficina/casual, decant/elixir, aromas etc
