@@ -69,7 +69,11 @@ Comportamientos: Usa mucho el celular, agil con la navegacion por internet tanto
 4.  Historias de usuario
 
 Tener una pagina de confianza que enseña con guias y preguntas frecuentes y tambien de buenas ofertas
+
 Comprar facil desde el celular
+
 Mantenga los perfumes ya comprados
+
 Una interactividad y dinamica facil de entender
+
 Productos con diferentes tipos de segmentacion: calidos/frios, oficina/casual, decant/elixir, aromas etc
